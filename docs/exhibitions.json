@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-15 14:38",
+ "updated_at": "2026-11-22 19:40",
  "museums": [
   {
    "id": "tobikan",
@@ -17,7 +17,9 @@
    "short": "MOT"
   }
  ],
- "errors": [],
+ "errors": [
+  "mot"
+ ],
  "exhibitions": [
   {
    "museum": "mot",
