@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-22 19:40",
+ "updated_at": "2026-11-29 19:46",
  "orchestras": [
   {
    "id": "nhk",
@@ -41,86 +41,6 @@
  "errors": [],
  "concerts": [
   {
-   "orchestra": "jpo",
-   "title": "第422回横浜定期演奏会",
-   "date": "2026-11-22",
-   "time": "15:00",
-   "venue": "横浜みなとみらいホール",
-   "conductor": "カーチュン・ウォン",
-   "performers": [
-    "ピアノ：サー・スティーヴン・ハフ"
-   ],
-   "program": [
-    "ベートーヴェン：ピアノ協奏曲第5番《皇帝》 変ホ長調 op.73",
-    "サン＝サーンス：交響曲第3番《オルガン付き》 ハ短調 op.78"
-   ],
-   "url": "https://japanphil.or.jp/concert/20261122/",
-   "sale_date": null,
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "oek",
-   "title": "第506回定期公演フィルハーモニー・シリーズ",
-   "date": "2026-11-27",
-   "time": "19:00",
-   "venue": "石川県立音楽堂 コンサートホール",
-   "conductor": "川瀬賢太郎",
-   "performers": [
-    "ヴァイオリン：五嶋みどり"
-   ],
-   "program": [
-    "ボロディン：交響詩「中央アジアの草原にて」",
-    "チャイコフスキー：ヴァイオリン協奏曲 ニ長調 op.35",
-    "ビゼー：劇付随音楽「アルルの女」第１・第２組曲"
-   ],
-   "url": "https://www.oek.jp/event/7487-2",
-   "sale_date": "2026-08-27",
-   "sold_out": true,
-   "highlight": false
-  },
-  {
-   "orchestra": "kanaphil",
-   "title": "みなとみらいシリーズ定期演奏会第418回",
-   "date": "2026-11-28",
-   "time": "14:00",
-   "venue": "横浜みなとみらいホール",
-   "conductor": "沼尻竜典（音楽監督）",
-   "performers": [
-    "今井信子（ヴィオラ）"
-   ],
-   "program": [
-    "ベルリオーズ／交響曲「イタリアのハロルド」Op.16",
-    "ラヴェル／高雅で感傷的なワルツ",
-    "ラヴェル／ボレロ"
-   ],
-   "url": "https://www.kanaphil.or.jp/concert/3966/",
-   "sale_date": "2026-07-28",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "nhk",
-   "title": "第2077回 定期公演 Aプログラム",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "venue": "NHKホール",
-   "conductor": "シャルル・デュトワ",
-   "performers": [
-    "ピアノ : マルタ・アルゲリッチ"
-   ],
-   "program": [
-    "― N響100年特別企画 ―",
-    "ファリャ／バレエ組曲「三角帽子」第2番",
-    "ラヴェル／ピアノ協奏曲 ト長調",
-    "ベルリオーズ／幻想交響曲 作品14"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612A.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
    "orchestra": "nhk",
    "title": "第2077回 定期公演 Aプログラム",
    "date": "2026-11-29",
@@ -159,7 +79,7 @@
    ],
    "url": "https://yomikyo.or.jp/concert/2026/01/663-1.php",
    "sale_date": "2026-07-20",
-   "sold_out": false,
+   "sold_out": true,
    "highlight": false
   },
   {
