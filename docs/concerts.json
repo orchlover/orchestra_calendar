@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29 19:46",
+ "updated_at": "2026-12-06 19:46",
  "orchestras": [
   {
    "id": "nhk",
@@ -42,122 +42,6 @@
  "concerts": [
   {
    "orchestra": "nhk",
-   "title": "第2077回 定期公演 Aプログラム",
-   "date": "2026-11-29",
-   "time": "14:00",
-   "venue": "NHKホール",
-   "conductor": "シャルル・デュトワ",
-   "performers": [
-    "ピアノ : マルタ・アルゲリッチ"
-   ],
-   "program": [
-    "― N響100年特別企画 ―",
-    "ファリャ／バレエ組曲「三角帽子」第2番",
-    "ラヴェル／ピアノ協奏曲 ト長調",
-    "ベルリオーズ／幻想交響曲 作品14"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612A.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "yomikyo",
-   "title": "第663回定期演奏会",
-   "date": "2026-11-30",
-   "time": "19:00",
-   "venue": "サントリーホール",
-   "conductor": "フランソワ＝グザヴィエ・ロト",
-   "performers": [
-    "エマニュエル・パユ（フルート）",
-    "種谷典子（ソプラノ）",
-    "林悠介（第1コンサートマスター）"
-   ],
-   "program": [
-    "マヌリ：サッカード〜フルートとオーケストラのための",
-    "マーラー：交響曲第4番 ト長調「大いなる喜びへの賛歌」"
-   ],
-   "url": "https://yomikyo.or.jp/concert/2026/01/663-1.php",
-   "sale_date": "2026-07-20",
-   "sold_out": true,
-   "highlight": false
-  },
-  {
-   "orchestra": "jpo",
-   "title": "第786回東京定期演奏会［金］",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "venue": "サントリーホール",
-   "conductor": "沖澤のどか",
-   "performers": [
-    "ピアノ：阪田知樹"
-   ],
-   "program": [
-    "レーガー：ピアノ協奏曲 ヘ短調 op.114",
-    "ブラームス：交響曲第2番 ニ長調 op.73"
-   ],
-   "url": "https://japanphil.or.jp/concert/20261204/",
-   "sale_date": null,
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "nhk",
-   "title": "第2078回 定期公演 Cプログラム",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "venue": "NHKホール",
-   "conductor": "シャルル・デュトワ",
-   "performers": [],
-   "program": [
-    "― N響100年特別企画 ベートーヴェン交響曲全曲演奏4 ―",
-    "ベートーヴェン／交響曲 第4番 変ロ長調 作品60",
-    "ベートーヴェン／交響曲 第7番 イ長調 作品92"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612C.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "jpo",
-   "title": "第786回東京定期演奏会［土］",
-   "date": "2026-12-05",
-   "time": "14:00",
-   "venue": "サントリーホール",
-   "conductor": "沖澤のどか",
-   "performers": [
-    "ピアノ：阪田知樹"
-   ],
-   "program": [
-    "レーガー：ピアノ協奏曲 ヘ短調 op.114",
-    "ブラームス：交響曲第2番 ニ長調 op.73"
-   ],
-   "url": "https://japanphil.or.jp/concert/20261205/",
-   "sale_date": null,
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "nhk",
-   "title": "第2078回 定期公演 Cプログラム",
-   "date": "2026-12-05",
-   "time": "14:00",
-   "venue": "NHKホール",
-   "conductor": "シャルル・デュトワ",
-   "performers": [],
-   "program": [
-    "― N響100年特別企画 ベートーヴェン交響曲全曲演奏4 ―",
-    "ベートーヴェン／交響曲 第4番 変ロ長調 作品60",
-    "ベートーヴェン／交響曲 第7番 イ長調 作品92"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612C.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "nhk",
    "title": "第2079回 定期公演 Bプログラム",
    "date": "2026-12-10",
    "time": "19:00",
@@ -168,7 +52,7 @@
    ],
    "program": [
     "モーツァルト／歌劇「魔笛」序曲",
-    "スルンカ／煙─チェロとオーケストラのための（2025／2026）［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
+    "スルンカ／煙─チェロとオーケストラのための［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
     "メンデルスゾーン／交響曲 第3番 イ短調 作品56「スコットランド」"
    ],
    "url": "https://www.nhkso.or.jp/concert/202612B.html",
@@ -188,7 +72,7 @@
    ],
    "program": [
     "モーツァルト／歌劇「魔笛」序曲",
-    "スルンカ／煙─チェロとオーケストラのための（2025／2026）［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
+    "スルンカ／煙─チェロとオーケストラのための［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
     "メンデルスゾーン／交響曲 第3番 イ短調 作品56「スコットランド」"
    ],
    "url": "https://www.nhkso.or.jp/concert/202612B.html",
@@ -418,7 +302,7 @@
    ],
    "program": [
     "― ベートーヴェン没後200年 ピアノ協奏曲全曲演奏1 ―",
-    "ソレンセン／夕暮れの大地（2017）",
+    "ソレンセン／夕暮れの大地",
     "ベートーヴェン／ピアノ協奏曲 第1番 ハ長調 作品15",
     "ニルセン／交響曲 第6番「シンフォニア・センプリーチェ」"
    ],
@@ -459,7 +343,7 @@
    ],
    "program": [
     "― ベートーヴェン没後200年 ピアノ協奏曲全曲演奏1 ―",
-    "ソレンセン／夕暮れの大地（2017）",
+    "ソレンセン／夕暮れの大地",
     "ベートーヴェン／ピアノ協奏曲 第1番 ハ長調 作品15",
     "ニルセン／交響曲 第6番「シンフォニア・センプリーチェ」"
    ],
@@ -925,7 +809,7 @@
     "ストラヴィンスキー／管楽八重奏曲（３楽章形式）",
     "武満徹／シグナルズ・フロム・ヘヴン（金管のための）2部構成",
     "メンデルスゾーン／管楽のための序曲 ハ長調Op.24（1838年拡大版）",
-    "ラヴェル（大橋晃一編曲）／亡き王女のためのパヴァーヌ",
+    "ラヴェル（大橋晃一編曲）／クープランの墓",
     "ミヨー／フランス組曲Op.248"
    ],
    "url": "https://www.kanaphil.or.jp/concert/3982/",
@@ -1035,7 +919,7 @@
   },
   {
    "orchestra": "njp",
-   "title": "#676〈オペラシティ・シリーズ〉",
+   "title": "#676〈サントリーホール・シリーズ（東京オペラシティ公演）〉",
    "date": "2027-04-09",
    "time": "19:00",
    "venue": "東京オペラシティ",
@@ -1106,6 +990,26 @@
    ],
    "url": "https://www.nhkso.or.jp/concert/202704A.html",
    "sale_date": "2027-02-23",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "oek",
+   "title": "第512回定期公演マイスター・シリーズ",
+   "date": "2027-04-17",
+   "time": "14:00",
+   "venue": "石川県立音楽堂 コンサートホール",
+   "conductor": "松井慶太",
+   "performers": [
+    "ヴァイオリン：竹内鴻史郎"
+   ],
+   "program": [
+    "モーツァルト：ディヴェルティメント 第１番 変ホ長調 K.113(第1版)",
+    "ベートーヴェン：ヴァイオリン協奏曲 ニ長調 op.61",
+    "メンデルスゾーン：交響曲 第1番 ハ短調 op.11"
+   ],
+   "url": "https://www.oek.jp/event/9019-2",
+   "sale_date": "2027-01-17",
    "sold_out": false,
    "highlight": false
   },
@@ -1184,7 +1088,7 @@
    ],
    "program": [
     "シャブリエ／楽しい行進曲",
-    "プーランク／2台のピアノのための協奏曲FP.61",
+    "プーランク／2台のピアノのための協奏曲ニ短調FP.61",
     "ラヴェル／バレエ音楽「ダフニスとクロエ」全曲"
    ],
    "url": "https://www.kanaphil.or.jp/concert/4504/",
@@ -1390,6 +1294,22 @@
    "highlight": false
   },
   {
+   "orchestra": "oek",
+   "title": "第513回定期公演フィルハーモニー・シリーズ",
+   "date": "2027-05-16",
+   "time": "14:00",
+   "venue": "石川県立音楽堂 コンサートホール",
+   "conductor": "川瀬賢太郎",
+   "performers": [],
+   "program": [
+    "マーラー：交響曲 第10番（カステレッティ編曲による室内オーケストラ版）"
+   ],
+   "url": "https://www.oek.jp/event/9039-2",
+   "sale_date": "2027-02-16",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
    "orchestra": "nhk",
    "title": "第2087回 定期公演 Cプログラム",
    "date": "2027-05-21",
@@ -1448,6 +1368,77 @@
    ],
    "url": "https://www.kanaphil.or.jp/concert/4516/",
    "sale_date": "2027-01-26",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "jpo",
+   "title": "第428回横浜定期演奏会",
+   "date": "2027-06-05",
+   "time": "15:00",
+   "venue": "横浜みなとみらいホール",
+   "conductor": "下野竜也",
+   "performers": [
+    "チェロ：門脇大樹"
+   ],
+   "program": [
+    "フンパーディンク：歌劇《ヘンゼルとグレーテル》より「夕べの祈り」～「天使のマイム（夢のパントマイム）」",
+    "シューマン：チェロ協奏曲 イ短調 op.129",
+    "ブラームス：交響曲第4番 ホ短調 op.98"
+   ],
+   "url": "https://japanphil.or.jp/concert/20270605/",
+   "sale_date": "2027-01-26",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "nhk",
+   "title": "第2088回 定期公演 Aプログラム",
+   "date": "2027-06-05",
+   "time": "18:00",
+   "venue": "NHKホール",
+   "conductor": "トゥガン・ソヒエフ",
+   "performers": [],
+   "program": [
+    "モーツァルト／交響曲 第35番 ニ長調 K. 385「ハフナー」",
+    "ブルックナー／交響曲 第3番 ニ短調「ワーグナー」（第3稿／1889）"
+   ],
+   "url": "https://www.nhkso.or.jp/concert/202706A.html",
+   "sale_date": "2027-02-23",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "kanaphil",
+   "title": "ミューザ川崎シリーズ第7回",
+   "date": "2027-06-06",
+   "time": "14:00",
+   "venue": "ミューザ川崎シンフォニーホール",
+   "conductor": "小泉和裕（特別客演指揮者）",
+   "performers": [],
+   "program": [
+    "シューベルト／交響曲第7番ロ短調D759「未完成」",
+    "ベルリオーズ／幻想交響曲Op.14"
+   ],
+   "url": "https://www.kanaphil.or.jp/concert/4513/",
+   "sale_date": "2027-02-16",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "nhk",
+   "title": "第2088回 定期公演 Aプログラム",
+   "date": "2027-06-06",
+   "time": "14:00",
+   "venue": "NHKホール",
+   "conductor": "トゥガン・ソヒエフ",
+   "performers": [],
+   "program": [
+    "モーツァルト／交響曲 第35番 ニ長調 K. 385「ハフナー」",
+    "ブルックナー／交響曲 第3番 ニ短調「ワーグナー」（第3稿／1889）"
+   ],
+   "url": "https://www.nhkso.or.jp/concert/202706A.html",
+   "sale_date": "2027-02-23",
    "sold_out": false,
    "highlight": false
   }
