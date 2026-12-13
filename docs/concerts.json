@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 19:46",
+ "updated_at": "2026-12-13 20:08",
  "orchestras": [
   {
    "id": "nhk",
@@ -41,46 +41,6 @@
  "errors": [],
  "concerts": [
   {
-   "orchestra": "nhk",
-   "title": "第2079回 定期公演 Bプログラム",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "venue": "サントリーホール",
-   "conductor": "マキシム・エメリャニチェフ",
-   "performers": [
-    "チェロ : ニコラ・アルトシュテット"
-   ],
-   "program": [
-    "モーツァルト／歌劇「魔笛」序曲",
-    "スルンカ／煙─チェロとオーケストラのための［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
-    "メンデルスゾーン／交響曲 第3番 イ短調 作品56「スコットランド」"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612B.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
-   "orchestra": "nhk",
-   "title": "第2079回 定期公演 Bプログラム",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "venue": "サントリーホール",
-   "conductor": "マキシム・エメリャニチェフ",
-   "performers": [
-    "チェロ : ニコラ・アルトシュテット"
-   ],
-   "program": [
-    "モーツァルト／歌劇「魔笛」序曲",
-    "スルンカ／煙─チェロとオーケストラのための［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
-    "メンデルスゾーン／交響曲 第3番 イ短調 作品56「スコットランド」"
-   ],
-   "url": "https://www.nhkso.or.jp/concert/202612B.html",
-   "sale_date": "2026-10-25",
-   "sold_out": false,
-   "highlight": false
-  },
-  {
    "orchestra": "jpo",
    "title": "第423回横浜定期演奏会",
    "date": "2026-12-19",
@@ -103,7 +63,7 @@
    ],
    "url": "https://japanphil.or.jp/concert/20261219/",
    "sale_date": null,
-   "sold_out": false,
+   "sold_out": true,
    "highlight": false
   },
   {
@@ -1439,6 +1399,48 @@
    ],
    "url": "https://www.nhkso.or.jp/concert/202706A.html",
    "sale_date": "2027-02-23",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "jpo",
+   "title": "第791回東京定期演奏会［金］",
+   "date": "2027-06-11",
+   "time": "19:00",
+   "venue": "東京オペラシティコンサートホール",
+   "conductor": "沼尻竜典",
+   "performers": [
+    "ピアノ：牛田智大"
+   ],
+   "program": [
+    "アッテルベリ：ヴァイオリン、ヴィオラ、弦楽オーケストラのための組曲第3番 op.19-1",
+    "（ヴァイオリン独奏：扇谷 泰朋、ヴィオラ独奏：安達 真理）",
+    "ラフマニノフ：パガニーニの主題による狂詩曲 op.43",
+    "ニールセン：交響曲第4番《不滅》 op.29"
+   ],
+   "url": "https://japanphil.or.jp/concert/20270611/",
+   "sale_date": "2027-01-26",
+   "sold_out": false,
+   "highlight": false
+  },
+  {
+   "orchestra": "jpo",
+   "title": "第791回東京定期演奏会［土］",
+   "date": "2027-06-12",
+   "time": "14:00",
+   "venue": "東京オペラシティコンサートホール",
+   "conductor": "沼尻竜典",
+   "performers": [
+    "ピアノ：牛田智大"
+   ],
+   "program": [
+    "アッテルベリ：ヴァイオリン、ヴィオラ、弦楽オーケストラのための組曲第3番 op.19-1",
+    "（ヴァイオリン独奏：扇谷 泰朋、ヴィオラ独奏：安達 真理）",
+    "ラフマニノフ：パガニーニの主題による狂詩曲 op.43",
+    "ニールセン：交響曲第4番《不滅》 op.29"
+   ],
+   "url": "https://japanphil.or.jp/concert/20270612/",
+   "sale_date": "2027-01-26",
    "sold_out": false,
    "highlight": false
   }

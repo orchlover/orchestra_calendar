@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 19:46",
+ "updated_at": "2026-12-13 20:08",
  "museums": [
   {
    "id": "tobikan",
@@ -21,14 +21,6 @@
   "mot"
  ],
  "exhibitions": [
-  {
-   "museum": "mot",
-   "title": "多田美波―光、凛と ゆれる",
-   "start": "2026-08-29",
-   "end": "2026-12-06",
-   "url": "https://www.mot-art-museum.jp/exhibitions/Tada-Minami/",
-   "highlight": false
-  },
   {
    "museum": "mot",
    "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
@@ -102,6 +94,14 @@
    "highlight": false
   },
   {
+   "museum": "nact",
+   "title": "開館20周年記念 Re: VIEW 国立美術館コレクションに出会う6つの鍵",
+   "start": "2027-04-21",
+   "end": "2027-07-26",
+   "url": "https://www.nact.jp/exhibition_special/2027/review2027/",
+   "highlight": false
+  },
+  {
    "museum": "tobikan",
    "title": "デュフィ展",
    "start": "2027-04-24",
@@ -138,7 +138,7 @@
    "title": "ギルバート＆ジョージ展",
    "start": "2027-09-17",
    "end": "2027-12-20",
-   "url": "https://www.nact.jp/exhibition_special/2027/post/",
+   "url": "https://www.nact.jp/exhibition_special/2027/gilbert_george_art_exhibition/",
    "highlight": false
   },
   {
