@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13 20:08",
+ "updated_at": "2026-12-20 19:24",
  "museums": [
   {
    "id": "tobikan",
@@ -21,22 +21,6 @@
   "mot"
  ],
  "exhibitions": [
-  {
-   "museum": "mot",
-   "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
-   "start": "2026-09-05",
-   "end": "2026-12-13",
-   "url": "https://www.mot-art-museum.jp/exhibitions/Constellation/",
-   "highlight": false
-  },
-  {
-   "museum": "nact",
-   "title": "ルーヴル美術館展 ルネサンス",
-   "start": "2026-09-09",
-   "end": "2026-12-13",
-   "url": "https://www.nact.jp/exhibition_special/2026/louvre2026/",
-   "highlight": false
-  },
   {
    "museum": "nact",
    "title": "少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展",
